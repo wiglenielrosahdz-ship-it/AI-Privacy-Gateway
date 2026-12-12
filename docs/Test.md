@@ -6,9 +6,7 @@ These will then be subdivided into further sections based on the kind of bug and
 
 Key: 
     EXP: This is the expected value of a test case.
-    
     ACT: This is the actual value of a test case if it doesn't match the EXP.
-    
     *** This means the expected value is the actual value of the program, thus making it correct.
     
 -----------------------------------Non-A.I test values---------------------------------
