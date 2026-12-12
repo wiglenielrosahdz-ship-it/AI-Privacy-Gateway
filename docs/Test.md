@@ -128,6 +128,8 @@ Item 2 (again):
   Restored Prompt:
     877-241-LUNA
 
+***********Newly Added*******
+
 -------------------------------------A.I testing Values--------------------------------------
     
 These are prompts that you can try:
@@ -141,7 +143,17 @@ Masked Items:
 -[your name here]
 
 EXP Output 
-a brief email describing food containing these two tokens, particularly after "dear" and under "sincerely".
+A brief email describing food containing these two tokens, particularly after "dear" and under "sincerely".
 
 prompt:
-Write me a transaction confirmation email to [person name here], with order number [a random number],
+Write me a government email to [person name here], with order number [a random number], that uses SSN which is 123 45 6789.
+
+Masked Items:
+
+-Person's name here
+-A random number
+-SSN
+
+EXP Output:
+A pretty brief email regarding some form of inquiry regarding an order, it may or may not contain all tokens, although that is preferrable.
+(pretty vague, but this is not a user issue, more of a program issue.)
