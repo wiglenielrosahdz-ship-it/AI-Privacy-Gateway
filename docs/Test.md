@@ -140,9 +140,10 @@ Write me an email to Wiggle about food from [your name here].
 Masked Items:
 
 -Wiggle
+
 -[your name here]
 
-EXP Output 
+EXP Output:
 A brief email describing food containing these two tokens, particularly after "dear" and under "sincerely".
 
 prompt:
@@ -151,9 +152,12 @@ Write me a government email to [person name here], with order number [a random n
 Masked Items:
 
 -Person's name here
+
 -A random number
+
 -SSN
 
 EXP Output:
+
 A pretty brief email regarding some form of inquiry regarding an order, it may or may not contain all tokens, although that is preferrable.
 (pretty vague, but this is not a user issue, more of a program issue.)
