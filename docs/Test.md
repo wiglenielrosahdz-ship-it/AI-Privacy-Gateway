@@ -4,9 +4,10 @@ split between two different types of issues (Non-A.I test values and A.I test va
 These will then be subdivided into further sections based on the kind of bug and or issue to be tested.
 (as well as a expected | actual output).
 
-Key: EXP: This is the expected value of a test case.
+Key: 
+    EXP: This is the expected value of a test case.
     ACT: This is the actual value of a test case if it doesn't match the EXP.
-    *** This is expected value is the actual value of the program, thus making it correct.
+    *** This means the expected value is the actual value of the program, thus making it correct.
     
 -----------------------------------Non-A.I test values---------------------------------
 
@@ -129,3 +130,18 @@ Item 2 (again):
 
 -------------------------------------A.I testing Values--------------------------------------
     
+These are prompts that you can try:
+
+prompt: 
+Write me an email to Wiggle about food from [your name here].
+
+Masked Items:
+
+-Wiggle
+-[your name here]
+
+EXP Output 
+a brief email describing food containing these two tokens, particularly after "dear" and under "sincerely".
+
+prompt:
+Write me a transaction confirmation email to [person name here], with order number [a random number],
